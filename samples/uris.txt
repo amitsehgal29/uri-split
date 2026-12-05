@@ -1,0 +1,8 @@
+# Fictional lake, local, and API locations
+s3://lake-raw/orders/dt=2026-12-05/part-0001.parquet
+gs://lake-curated/weather/year=2026/month=12/data.json
+abfss://raw@storacct.dfs.core.windows.net/clicks/dt=2026-12-05/file.jsonl
+file:///data/landing/orders.csv
+https://api.example.test/v1/orders?page=2&limit=100
+not a uri
+hdfs://namenode:8020/user/data/facts/dt=2026-12-04/part-0000.parquet
